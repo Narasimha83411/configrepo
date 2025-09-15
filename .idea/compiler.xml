@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="eureka_server" />
+        <module name="codesnippet" />
+        <module name="codesnippet (1) (com.student_ms)" />
+        <module name="ApiGateWay" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="ApiGateWay" target="17" />
+      <module name="codesnippet" target="17" />
+      <module name="codesnippet (1) (com.student_ms)" target="17" />
+      <module name="eureka_server" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ApiGateWay" options="-parameters" />
+      <module name="codesnippet" options="-parameters" />
+      <module name="codesnippet (1) (com.student_ms)" options="-parameters" />
+      <module name="eureka_server" options="-parameters" />
+    </option>
+  </component>
+</project>

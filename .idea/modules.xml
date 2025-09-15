@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ApiGateWay/ApiGateWay/ApiGateWay.iml" filepath="$PROJECT_DIR$/ApiGateWay/ApiGateWay/ApiGateWay.iml" />
+      <module fileurl="file://$PROJECT_DIR$/address_ms/codesnippet/codesnippet.iml" filepath="$PROJECT_DIR$/address_ms/codesnippet/codesnippet.iml" />
+      <module fileurl="file://$PROJECT_DIR$/student_ms/codesnippet/codesnippet (1) (com.student_ms).iml" filepath="$PROJECT_DIR$/student_ms/codesnippet/codesnippet (1) (com.student_ms).iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/codesnippet_ms.iml" filepath="$PROJECT_DIR$/.idea/codesnippet_ms.iml" />
+      <module fileurl="file://$PROJECT_DIR$/eureka_server/eureka_server/eureka_server.iml" filepath="$PROJECT_DIR$/eureka_server/eureka_server/eureka_server.iml" />
+    </modules>
+  </component>
+</project>
